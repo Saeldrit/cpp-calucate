@@ -14,7 +14,7 @@ bool ReadNumber(Number &result) {
 }
 
 bool RunCalculatorCycle() {
-    Number number;
+    Number number = 0;
     bool ifWeCanUseCalculate = ReadNumber(number);
 
     if (!ifWeCanUseCalculate) {
@@ -63,7 +63,7 @@ bool RunCalculatorCycle() {
         } else if (command == "c") {
             result = 0;
         } else if (command == "q") {
-            return 0;
+            return true;
         } else if (command == "s") {
             wasSaved = true;
             savedNumber = result;

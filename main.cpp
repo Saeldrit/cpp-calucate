@@ -1,5 +1,5 @@
 #include "calculator.h"
 
 int main() {
-    RunCalculatorCycle();
+    return RunCalculatorCycle();
 }
